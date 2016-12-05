@@ -1,1 +1,23 @@
-# Hur man rapporterar närvaro som avdelningsledare
+Gå in på webbadressen:
+[https://skojjt.appspot.com](https://skojjt.appspot.com)
+
+Klicka på knappen "Närvaroregistrering".
+
+Klicka på Kår/Avdelning.
+
+Klicka på knappen längst ner "Nytt Möte".
+
+Fyll i namn och tid. Tryck sedan på "Lägg till".
+
+Kryssa i deltagarna på det mötet.
+
+När du är klar tryck på den oranga knappen under mötet, när den blir grön är det sparat.
+
+## Lägg till personer
+Om det saknas en deltagare på avdelningen kan man lägga till med knappen "Lägg till person".
+Där finns det två alternativ. Man kan söka upp bland kårmedlemmarna (rekommenderat).
+Fyll då i del av namnet i "Sök namn från registret", klicka på rätt namn som dyker upp under sökrutan.
+
+Om personen är ny, så kan man registrera med knappen "Registrera ny person"
+Fyll i alla uppgifter och Spara så kommer personen skapas i Skojjt.
+Personen kommer också att läggas till i scoutnets kölista (om webbkopplingen är uppsatt).
