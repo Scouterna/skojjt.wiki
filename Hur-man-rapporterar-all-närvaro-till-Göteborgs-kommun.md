@@ -2,9 +2,9 @@ Kontrollera först kåruppgifterna. Klicka på länken "Kårinformation" längs 
 Uppgifterna behövs för att ansökan till Göteborgs kommun ska bli korrekt (xml filen).
 Fyll i:
 
-# Organisationsnummer
+* Organisationsnummer
 
-# Kommunens förenings ID: Du hittar det på http://www.bok.goteborg.se/, logga in och gå till "Sök förening", sök upp din förening, klicka på länken. Notera länkadressens clientid=X, det är föreningens id.
+* Kommunens förenings ID: Du hittar det på http://www.bok.goteborg.se/, logga in och gå till "Sök förening", sök upp din förening, klicka på länken. Notera länkadressens clientid=X, det är föreningens id.
 
 När uppgifterna stämmer kan du gå till varje avdelning, klicka på länken längst ner på sidan. Då får du en fil som du laddar upp på [kommunens+sida](http://www.bok.goteborg.se/).
 
