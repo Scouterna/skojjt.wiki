@@ -21,3 +21,7 @@ Fyll då i del av namnet i "Sök namn från registret", klicka på rätt namn so
 Om personen är ny, så kan man registrera med knappen "Registrera ny person"
 Fyll i alla uppgifter och Spara så kommer personen skapas i Skojjt.
 Personen kommer också att läggas till i scoutnets kölista (om webbkopplingen är uppsatt).
+
+## Välj ledare
+Ledare listas överst på avdelningen med (L) efter namnet.
+Du gör en person till ledare genom att klicka på namnet och tryck på knappen "Gör till ledare".
