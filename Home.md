@@ -9,7 +9,7 @@ Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens 
 
 ## Användar guider
 
-* Hur man rapporterar närvaro som avdelningsledare
+* [Hur man rapporterar närvaro som avdelningsledare](https://github.com/martin-green/skojjt/wiki/Hur-man-rapporterar-n%C3%A4rvaro-som-avdelningsledare)
 
 * [Hur man importerar medlemmar från scoutnet](https://github.com/martin-green/skojjt/wiki/Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
 
