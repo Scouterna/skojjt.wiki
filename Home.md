@@ -6,6 +6,9 @@ Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens 
 Man kan också lägga till nya personer till kölistan på scoutnet.
 
 ## Användar guider
+
 * Hur man rapporterar närvaro som avdelningsledare
-* Hur man importerar medlemmar från scoutnet
+
+* [Hur man importerar medlemmar från scoutnet](https://github.com/martin-green/skojjt/wiki/Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
+
 * Hur man rapporterar all närvaro till Göteborgs kommun
