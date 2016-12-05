@@ -7,7 +7,7 @@ Från 2017 kräver Göteborgs kommun att man rapporterar närvaron digitalt, exc
 Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens alla avdelningar för rapportering.
 (Man kan också lägga till nya personer till kölistan på scoutnet.)
 
-## Användar guider
+## Användarguider
 
 * [Hur man rapporterar närvaro som avdelningsledare](https://github.com/martin-green/skojjt/wiki/Hur-man-rapporterar-n%C3%A4rvaro-som-avdelningsledare)
 
