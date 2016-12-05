@@ -6,6 +6,8 @@ Fyll i:
 
 * Kommunens förenings ID: Du hittar det på http://www.bok.goteborg.se/, logga in och gå till "Sök förening", sök upp din förening, klicka på länken. Notera länkadressens clientid=X, det är föreningens id.
 
+* Kommun ID. Ska vara 1480 för Göteborg [SKL Kommunkoder](https://skl.se/tjanster/kommunerlandsting/faktakommunerochlandsting/kommunkoder.2052.html)
+
 När uppgifterna stämmer kan du gå till varje avdelning, klicka på länken längst ner på sidan. Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/BidragIndividualShow.action?bidragType=1&selectedKategoriId=48&kategorized=false).
 
 Ansökan är bara öppen: 1 jul - 25 aug och 1 jan - 25 feb.
