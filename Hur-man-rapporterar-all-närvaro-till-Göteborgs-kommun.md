@@ -8,4 +8,6 @@ Fyll i:
 
 När uppgifterna stämmer kan du gå till varje avdelning, klicka på länken längst ner på sidan. Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/BidragIndividualShow.action?bidragType=1&selectedKategoriId=48&kategorized=false).
 
+Ansökan är bara öppen: 1 jul - 25 aug och 1 jan - 25 feb.
+
 Kontrollera att skojjts beräkningar stämmer med kommunens uträkning av deltagartillfällen. (Kommunen har en bugg, det skiljer på en person, till vår fördel).
