@@ -1,0 +1,11 @@
+# Skojjt
+## Närvarorapportering för scouter
+Skojjt är ett verktyg för att rapportera närvaro för att få aktivitetsbidrag.
+2017 kräver Göteborgs kommun att man rapporterar närvaron digitalt, excel-bladen ska inte användas längre.
+Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens alla avdelningar för rapportering.
+Man kan också lägga till nya personer till kölistan på scoutnet.
+
+## Användar guider
+* Hur man rapporterar närvaro som avdelningsledare
+* Hur man importerar medlemmar från scoutnet
+* Hur man rapporterar all närvaro till Göteborgs kommun
