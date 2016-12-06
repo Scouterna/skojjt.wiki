@@ -1,16 +1,14 @@
 Gå in på webbadressen:
 [https://skojjt.appspot.com](https://skojjt.appspot.com)
-
+Du behöver ha ett Google konto. När du använder skojjt första gången får du godkänna tillgång till ditt konto.
+Nu behöver du få tillgång till din kår i skojjt, skicka ett mejl till martin@famgreen.se för att få access.
+När du fått access kan du start registreringen.
 Klicka på knappen "Närvaroregistrering".
 
-Klicka på Kår/Avdelning.
-
+Klicka på din Kår/Avdelning.
 Klicka på knappen längst ner "Nytt Möte".
-
 Fyll i namn och tid. Tryck sedan på "Lägg till".
-
 Kryssa i deltagarna på det mötet.
-
 När du är klar tryck på den oranga knappen under mötet, när den blir grön är det sparat.
 
 ## Lägg till personer
