@@ -5,15 +5,18 @@ När du använder skojjt första gången får du godkänna tillgång till ditt k
 Nu behöver du få tillgång till din kår i skojjt, skicka ett mejl till martin@famgreen.se för att få access.
 När du fått access kan du start registreringen.
 Klicka på knappen "Närvaroregistrering".
+
 [[images/registreringsknapp.png]]
 
 Klicka på din Kår/Avdelning.
+
 [[images/skojjt_terminer.png]]
 
 Klicka på knappen längst ner "Nytt Möte".
 Fyll i namn och tid. Tryck sedan på "Lägg till".
 Kryssa i deltagarna på det mötet.
 När du är klar tryck på den oranga knappen under mötet, när den blir grön är det sparat.
+
 [[images/termin_avdelning.png]]
 
 ## Lägg till personer
