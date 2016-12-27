@@ -16,6 +16,8 @@ Här ska du:
 
 1. Valfritt: Generera api-nyckel för "Register a group member on a waitinglist"
 
+I Scoutnet behöver du ha rollen "Medlemsregistrerare", och möjligen "Webbansvarig" för att komma åt Webbkopplings fliken.
+
 Gå till https://skojjt.appspot.com/.
 Klicka på knappen "Import". (Om du inte ser den knappen behöver du få den rättigheten, kontakta: martin@famgreen.se)
 [[images/skojjt_import.png]]
