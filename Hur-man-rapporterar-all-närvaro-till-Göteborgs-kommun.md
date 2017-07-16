@@ -1,4 +1,6 @@
-Kontrollera först kåruppgifterna. Klicka på länken "Kårinformation" längs ner på sidan med kårens avdelningar.
+Byt till den termin som du vill rapportera för. När du rapporterar har förmodligen en ny termin precis startat, så du behöver byta till den förra. Du byter termin på sidan med alla avdelningar, längst upp.
+
+Kontrollera kåruppgifterna. Klicka på länken "Kårinformation" längs ner på sidan med kårens avdelningar.
 Uppgifterna behövs för att ansökan till Göteborgs kommun ska bli korrekt (xml filen).
 Fyll i:
 
