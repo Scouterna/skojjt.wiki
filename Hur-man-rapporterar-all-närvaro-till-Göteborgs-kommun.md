@@ -10,7 +10,8 @@ Fyll i:
 
 * Kommun ID. Ska vara 1480 för Göteborg. Se [SKL Kommunkoder](https://skl.se/tjanster/kommunerlandsting/faktakommunerochlandsting/kommunkoder.2052.html)
 
-När uppgifterna stämmer kan du gå till varje avdelning, klicka på länken längst ner på sidan. Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/RedovisaNarvaro.action).
+När uppgifterna stämmer kan du gå till varje avdelning, klicka på "Närvarorapport" längst, sen klickar du på länken: "Rapportfil för Göteborgs Kommun". 
+Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/RedovisaNarvaro.action).
 
 Ansökan är bara öppen: 1 jul - 25 aug och 1 jan - 25 feb.
 
