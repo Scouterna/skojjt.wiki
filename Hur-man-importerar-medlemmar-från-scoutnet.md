@@ -21,7 +21,7 @@ I Scoutnet behöver du ha rollen "Medlemsregistrerare", och möjligen "Webbansva
 Gå till https://skojjt.appspot.com/.
 [[images/skojjt_main.png]]
 
-##För att importera (metod 1):
+## För att importera (metod 1):
 
 Klicka på knappen "Import". (Om du inte ser den knappen behöver du få den rättigheten, kontakta: martin@famgreen.se)
 [[images/skojjt_import.png]]
@@ -42,7 +42,7 @@ Om den medlemmen som ska vara ledare saknas, använd knappen "Lägg till person"
 Klicka på personen som ska vara ledare, då kommer du till en ny sida där du trycker på "Gör till ledare". Klicka på länken för avdelningen för att gå tillbaka.
 När alla avdelningar har sina ledare satta så är det bara att rapportera närvaro.
 
-##Importera från föreningsinfo (metod 2):
+## Importera från föreningsinfo (metod 2):
 
 Från startsidan klickar du på knappen "Närvaro". Då kommer du till sidan med alla avdelningar. Här kan du klicka på "Kårinformation".
 [[images/scoutgroupinfo.png]]
