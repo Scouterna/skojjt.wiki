@@ -19,12 +19,14 @@ Här ska du:
 I Scoutnet behöver du ha rollen "Medlemsregistrerare", och möjligen "Webbansvarig" för att komma åt Webbkopplings fliken.
 
 Gå till https://skojjt.appspot.com/.
+[[images/skojjt_main.png]]
+
+##För att importera (metod 1):
+
 Klicka på knappen "Import". (Om du inte ser den knappen behöver du få den rättigheten, kontakta: martin@famgreen.se)
 [[images/skojjt_import.png]]
 
-För att importera:
-
-1. Fyll i Kår id 
+1. Fyll i Kår-id (siffran i den blå rutan i bilden)
 
 1. Api nyckeln för "Get a detaliled csv/xls/json list of all members"
 
@@ -39,3 +41,12 @@ Om den medlemmen som ska vara ledare saknas, använd knappen "Lägg till person"
 
 Klicka på personen som ska vara ledare, då kommer du till en ny sida där du trycker på "Gör till ledare". Klicka på länken för avdelningen för att gå tillbaka.
 När alla avdelningar har sina ledare satta så är det bara att rapportera närvaro.
+
+##Importera från föreningsinfo (metod 2):
+
+Från startsidan klickar du på knappen "Närvaro". Då kommer du till sidan med alla avdelningar. Här kan du klicka på "Kårinformation".
+[[images/scoutgroupinfo.png]]
+
+Fyll i alla api-nycklar här. Klicka "Spara och Starta import". Nästa gång är api-nycklarna sparade, och du kan importera direkt.
+
+Passa på att fylla i kölistans api-nyckel här så kan du lägga till personer direkt i skojjt. Se mer: [Kölistan](https://github.com/martin-green/skojjt/wiki/Scoutnets-k%C3%B6lista)

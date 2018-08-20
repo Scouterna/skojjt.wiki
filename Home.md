@@ -16,3 +16,5 @@ Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens 
 * [Hur man rapporterar all närvaro till Göteborgs kommun](https://github.com/martin-green/skojjt/wiki/Hur-man-rapporterar-all-n%C3%A4rvaro-till-G%C3%B6teborgs-kommun)
 
 * [Access till skojjt](https://github.com/martin-green/skojjt/wiki/Access-till-skojjt)
+
+* [Kölistan](https://github.com/martin-green/skojjt/wiki/Scoutnets-k%C3%B6lista)
