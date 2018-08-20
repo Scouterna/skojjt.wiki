@@ -12,7 +12,7 @@ Här ska du:
 
 1. Enabla webbkopplingen
 
-1. Generera api-nyckel för "Get a detaliled csv/xls/json list of all members"
+1. Generera api-nyckel för "Get a detaliled csv/xls/json list of all members" (Görs en gång)
 
 1. Valfritt: Generera api-nyckel för "Register a group member on a waitinglist"
 
