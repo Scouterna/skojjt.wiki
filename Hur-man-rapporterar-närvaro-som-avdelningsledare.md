@@ -8,6 +8,7 @@ Klicka på knappen "Närvaroregistrering".
 
 [[images/registreringsknapp.png]]
 
+Byt till rätt termin om det inte är rätt redan.
 Klicka på din Kår/Avdelning.
 
 [[images/skojjt_terminer.png]]
