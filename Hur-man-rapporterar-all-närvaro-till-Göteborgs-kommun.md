@@ -14,8 +14,8 @@ Fyll i:
 * Kommun ID. Ska vara 1480 för Göteborg. Se [SKL Kommunkoder](https://skl.se/tjanster/kommunerlandsting/faktakommunerochlandsting/kommunkoder.2052.html)
 
 När uppgifterna stämmer kan du gå till varje avdelning och rapportera närvaro.
-~~Klicka på "Närvarorapport" längst ner, sen klickar du på länken: "Rapportfil för Göteborgs Kommun". ~~
-~~Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/RedovisaNarvaro.action). ~~
+~~Klicka på "Närvarorapport" längst ner, sen klickar du på länken: "Rapportfil för Göteborgs Kommun".~~
+~~Då får du en fil som du laddar upp på sidan för [aktivitetsbidrag](http://www.bok.goteborg.se/RedovisaNarvaro.action).~~
 ~~Kontrollera att skojjts beräkningar stämmer med kommunens uträkning av deltagartillfällen.~~
 
 Nytt för 2018-vt är att Göteborgskommun inte vill ha en xml fil uppladdad. Nu räcker det med att rapportera antalet deltagartillfällen. Använd knappen "Bidragsinfo" på avdelningssidan för att få den informationen.
