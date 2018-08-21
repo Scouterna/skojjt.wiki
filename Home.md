@@ -1,5 +1,4 @@
-# Skojjt
-![logo](images/logo.png)
+![Skojjt](images/logo.png)
 ## Närvarorapportering för scouter
 Skojjt är ett verktyg för att rapportera närvaro för att få aktivitetsbidrag.
 
