@@ -34,6 +34,8 @@ Klicka på knappen "Import". (Om du inte ser den knappen behöver du få den rä
 
 Om allt går bra så kan du gå till "Hem" länken och sen till "Närvaroregistrering".
 
+Personer som har slutat kommer att markeras med (B).
+
 ## Lägg till ledare på avdelningarna
 På avdelningarna kan man behöva lägga till ledare.
 
@@ -49,4 +51,4 @@ Från startsidan klickar du på knappen "Närvaro". Då kommer du till sidan med
 
 Fyll i alla api-nycklar här. Klicka "Spara och Starta import". Nästa gång är api-nycklarna sparade, och du kan importera direkt.
 
-Passa på att fylla i kölistans api-nyckel här så kan du lägga till personer direkt i skojjt. Se mer: [Kölistan](https://github.com/martin-green/skojjt/wiki/Scoutnets-k%C3%B6lista)
+Passa på att fylla i kölistans api-nyckel här så kan du lägga till personer direkt i skojjt. Se mer: [Kölistan](Scoutnets-k%C3%B6lista)
