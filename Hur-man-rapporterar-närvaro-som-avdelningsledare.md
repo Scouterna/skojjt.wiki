@@ -24,7 +24,7 @@ När du är klar tryck på den oranga knappen under mötet, när den blir grön 
 Om det saknas en deltagare på avdelningen kan man lägga till med knappen "Lägg till person".
 Där finns det två alternativ. Man kan söka upp bland kårmedlemmarna (rekommenderat).
 Fyll då i del av namnet i "Sök namn från registret", klicka på rätt namn som dyker upp under sökrutan.
-Man kan behöva importera från scoutnet för att få de senaste medlemmarna, [se här](https://github.com/martin-green/skojjt/wiki/Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
+Man kan behöva importera från scoutnet för att få de senaste medlemmarna, [se här](Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
 
 Om personen är ny, så kan man registrera med knappen "Registrera ny person"
 Fyll i alla uppgifter och Spara så kommer personen skapas i Skojjt.
