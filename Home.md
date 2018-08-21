@@ -9,12 +9,15 @@ Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens 
 
 ## Användarguider
 
-* [Hur man rapporterar närvaro som avdelningsledare](https://github.com/martin-green/skojjt/wiki/Hur-man-rapporterar-n%C3%A4rvaro-som-avdelningsledare)
+* [Hur man rapporterar närvaro som avdelningsledare](Hur-man-rapporterar-n%C3%A4rvaro-som-avdelningsledare)
 
-* [Hur man importerar medlemmar från scoutnet](https://github.com/martin-green/skojjt/wiki/Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
+* [Hur man importerar medlemmar från scoutnet](Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
 
-* [Hur man rapporterar all närvaro till Göteborgs kommun](https://github.com/martin-green/skojjt/wiki/Hur-man-rapporterar-all-n%C3%A4rvaro-till-G%C3%B6teborgs-kommun)
+* [Hur man rapporterar all närvaro till Göteborgs kommun](Hur-man-rapporterar-all-n%C3%A4rvaro-till-G%C3%B6teborgs-kommun)
 
-* [Access till skojjt](https://github.com/martin-green/skojjt/wiki/Access-till-skojjt)
+* [Access till skojjt](Access-till-skojjt)
 
-* [Kölistan](https://github.com/martin-green/skojjt/wiki/Scoutnets-k%C3%B6lista)
+* [Kölistan](Scoutnets-k%C3%B6lista)
+
+* [Ny termin](Ny-termin)
+
