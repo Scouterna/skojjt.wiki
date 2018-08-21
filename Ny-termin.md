@@ -3,6 +3,7 @@ Här är lite tips om hur man ska göra inför en ny termin.
 I Scoutnet:
 1. Uppdatera medlemmar, lägg till från eventuell kö.
 1. Flytta scouter till rätt avdelning, skapa gärna patruller i scoutnet.
+
 I Skojjt:
 1. Importera i Skojjt. Se [Import från Scoutnet](Hur-man-importerar-medlemmar-fr%C3%A5n-scoutnet)
 1. Eventuellt kan du behöva rensa bort scouter från avdelningarna. Om man har importerat först och flyttat sen så ligger personerna kvar på den förra avdelningen. Personer som har slutat kommer att markeras med (B).
