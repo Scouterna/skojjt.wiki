@@ -4,8 +4,15 @@ Skojjt är ett verktyg för att rapportera närvaro för att få aktivitetsbidra
 
 Från 2017 kräver Göteborgs kommun att man rapporterar närvaron digitalt, excel-bladen ska inte användas längre.
 
-Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens alla avdelningar för rapportering.
+Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens alla avdelningar för rapportering,
+termin för termin.
 (Man kan också lägga till nya personer till kölistan på scoutnet.)
+
+Fler funktioner har tillkommit med tiden.
+En sådan är att fylla i en lägerbidragsansökan utifrån
+närvaro som är markerad som läger. För tillfället finns
+mallar för Göteborg och Stockholm. För Stockholm finne
+en instruktion nedan. Processen för Göteborg är liknande.
 
 ## Användarguider
 
@@ -20,4 +27,6 @@ Skojjt har stöd för att hämta medlemmar från scoutnet och skapa upp kårens 
 * [Kölistan](Scoutnets-k%C3%B6lista)
 
 * [Ny termin](Ny-termin)
+
+* [Lägerbidrag Stocholm](lagerbidrag-sthlm)
 
