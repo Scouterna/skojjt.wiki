@@ -28,5 +28,5 @@ en instruktion nedan. Processen för Göteborg är liknande.
 
 * [Ny termin](Ny-termin)
 
-* [Lägerbidrag Stocholm](lagerbidrag-sthlm)
+* [Lägerbidrag Stockholm](Lägerbidrag-Stockholm)
 
