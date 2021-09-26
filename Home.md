@@ -28,5 +28,9 @@ en instruktion nedan. Processen för Göteborg är liknande.
 
 * [Ny termin](Ny-termin)
 
+* [Märken](Märken)
+
+* [Registrera märken i Scoutnet](MärkenIScoutnet)
+
 * [Lägerbidrag Stockholm](Lägerbidrag-Stockholm)
 
