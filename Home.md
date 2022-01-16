@@ -34,3 +34,4 @@ en instruktion nedan. Processen för Göteborg är liknande.
 
 * [Lägerbidrag Stockholm](Lägerbidrag-Stockholm)
 
+* [Aktivitetsbidrag i Stockholm](Hur-man-s%C3%ker-aktivitetsst%C3%dsbidrag-i-Stockholm.md)
