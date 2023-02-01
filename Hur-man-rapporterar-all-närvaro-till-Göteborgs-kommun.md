@@ -17,17 +17,7 @@ Fyll i:
 
 ## Göteborg har ny metod för ansökan från 2023-vt.
 
-Börja med att skapa en medlemsfil i csv format. Du kan ladda ner en medlemslista från Scoutnet i excelformat. Ta bort alla fält förutom:
-
-`Förnamn;Efternamn;Personnummer;Postnummer;Är bosatt i Göteborgs Stad (Ja/Nej);Har funktionsnedsättning (Ja/Nej)`.
-
-Fyll i raderna med "Är bosatt i Göteborgs Stad (Ja/Nej)" och "Har funktionsnedsättning (Ja/Nej)".
-
-Spara filen som .csv format. 
-
-
 Logga in på: [Göteborgs stads bokning och bidrag](https://bokningochbidrag.goteborg.se/admin/softadmin.aspx)
-
 
 Välj "Administratör för <min scoutkår>".
 
@@ -38,7 +28,7 @@ Klicka på "Min förening".
 
 Klicka på "Medlemmar".
 
-Klicka på läs in medlemsfil. Det är csv filen som du har sparat, se ovan.
+Klicka på "Läs in medlemsfil". Du kan hämta en medlemsfil från Skojjt, på sidan med alla avdelningar finns en länk "Hämta medlemslista för Göteborgs kommun". Den filen laddar du upp.
 
 Klicka på "Närvaro". 
 
