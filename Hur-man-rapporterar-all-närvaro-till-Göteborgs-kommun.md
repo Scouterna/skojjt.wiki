@@ -39,5 +39,7 @@ Aktivitetskort".
 
 Ladda upp den filen till "Närvarofil" på kommunens sida "Ladda upp närvarokort", tryck på spara.
 
+Sista steget är att göra själva bidragsansökan. Gå till "Tillgängliga bidrag", välj "Aktivitetsbidrag", fyll i, skicka in.
+
 
 Ansökan är bara öppen: 1 jul - 25 aug och 1 jan - 25 feb.
