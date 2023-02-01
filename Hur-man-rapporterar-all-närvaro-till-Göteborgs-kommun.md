@@ -25,11 +25,14 @@ Fyll i raderna med "Är bosatt i Göteborgs Stad (Ja/Nej)" och "Har funktionsned
 
 Spara filen som .csv format. 
 
-Gå till: [Aktivitetsbidrag](https://bokningochbidrag.goteborg.se/admin/softadmin.aspx)
 
-Logga in.
+Logga in på: [Göteborgs stads bokning och bidrag](https://bokningochbidrag.goteborg.se/admin/softadmin.aspx)
+
 
 Välj "Administratör för <min scoutkår>".
+
+Första gången behöver du fylla lite uppgifter för din förening. Klicka på "Ändra Förening". Kryssa i rutan: "Föreningen godkänner hämtning av närvarokort
+från IdrottOnline vid ansökan om aktivitetsbidrag". Det gör att man kan använda digitala närvarokort senare. Passa på att gå igenom övriga uppgifter. Tryck "Spara" längst ner.
 
 Klicka på "Min förening".
 
